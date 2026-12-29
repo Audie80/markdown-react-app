@@ -20,7 +20,7 @@
   "devDependencies": {
     "@eslint/compat": "^2.0.0",
     "@types/jsdom": "^30.0.0",
-    "@types/node": "26.6.11",
+    "@types/node": "26.6.12",
     "@types/react": "^19",
     "bootstrap": "^5.3.9",
     "cypress": "^16.6.0",
